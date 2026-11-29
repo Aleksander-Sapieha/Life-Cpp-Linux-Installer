@@ -4,4 +4,4 @@ This script installs [Life: C++ Edition](https://github.com/Aleksander-Sapieha/L
 
 This can also be done manually using Make
 
-### This script requires SUDO, but it safe to use
+### This script requires SUDO, but is safe to use
